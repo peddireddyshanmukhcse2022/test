@@ -1,0 +1,54 @@
+Task Similarity Check ✅
+No delivered Dynamo task is too similar to this task.
+
+Artifact	Highest similarity score
+Instruction	0.6263874305962907
+Verifier	0.7771517964782527
+Task fingerprint	0.7929439354776532
+Threshold: 0.9 (a score at or above this value is blocked)
+This check is enforced. The matched task and its contents are intentionally hidden.
+
+Job summary generated at run-time
+review / validation summary
+Docker Build
+✅ Docker build successful
+
+Oracle Validation (env=docker)
+✅ Oracle (solution) passes all tests (reward: 1.000)
+
+Output
+Nop Validation (env=docker)
+✅ Nop (no action) correctly fails tests (reward: 0.000)
+
+Output
+Job summary generated at run-time
+review / pass2 summary
+pass@2 timeout pre-check (env=daytona, agent-run budget = task timeout_sec capped at 3600s/1hr, excludes env startup)
+Output
+Job summary generated at run-time
+Annotations
+4 errors and 8 warnings
+review / pass2
+Process completed with exit code 1.
+review / pass2
+pass@2: no valid agent failure (0 of 2 runs failed genuinely). pass@5 is skipped until the task produces >=1 valid fail. See the PR comment for the cause (too easy / task-verifier issue / env-infra error).
+review / gate
+Process completed with exit code 1.
+review / gate
+Pipeline not green — pass2=failure tier1=skipped qc_gate=skipped deep_review=skipped ava_review=skipped trials=skipped. PR is blocked (a Tier-1 HOLD blocks here until the required fixes are attempted).
+review / changes
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, marocchino/sticky-pull-request-comment@773744901bac0e8cbb5a0dc842800d45e9b2b405. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / cosine_similarity
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, marocchino/sticky-pull-request-comment@773744901bac0e8cbb5a0dc842800d45e9b2b405. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / review
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / similarity
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / validation
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02, astral-sh/setup-uv@38f3f104447c67c051c4a08e39b64a148898af3a, marocchino/sticky-pull-request-comment@773744901bac0e8cbb5a0dc842800d45e9b2b405. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / pass2
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02, astral-sh/setup-uv@38f3f104447c67c051c4a08e39b64a148898af3a, marocchino/sticky-pull-request-comment@773744901bac0e8cbb5a0dc842800d45e9b2b405. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / claude-cost-report
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+review / pass2_suggestion
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
